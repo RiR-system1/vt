@@ -1,0 +1,6 @@
+{
+  "name": "RiR Game — Battle Royale",
+  "description": "Free Fire-style 3D mobile & desktop Battle Royale game with characters, gloo walls, vehicles, safe zone, airdrops, and Bengali/English HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
